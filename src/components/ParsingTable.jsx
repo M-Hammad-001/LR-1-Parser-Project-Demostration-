@@ -49,7 +49,7 @@ export default function ParsingTable() {
 
   return (
     <div className={`panel ${darkMode ? 'dark' : 'light'}`}>
-      <div className="panel-header">
+      <div className="panel-header mb-10">
         <div className="panel-title">Parsing Table</div>
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
           {conflicts.length > 0 && (

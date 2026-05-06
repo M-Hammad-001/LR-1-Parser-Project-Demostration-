@@ -122,20 +122,20 @@ function drawDFA(parserData, svgEl, activeState, activeTransition, darkMode, onS
 
   const C = darkMode
     ? {
-        nodeFill:   '#1e1e1e', nodeBorder: '#444',
-        headerFill: '#252525', headerText: '#e5e5e5',
-        itemText:   '#d4d4d4', dimText: '#888',
-        edge: '#555', edgeLabel: '#aaa',
-        active: '#f59e0b', accept: '#4ade80', start: '#60a5fa',
-        divider: '#333',
+        nodeFill:   '#101b1b', nodeBorder: '#36524f',
+        headerFill: '#142321', headerText: '#edf7f4',
+        itemText:   '#d6e7e2', dimText: '#6f8781',
+        edge: '#56706b', edgeLabel: '#a8bbb6',
+        active: '#fbbf24', accept: '#86efac', start: '#5eead4',
+        divider: '#203432',
       }
     : {
-        nodeFill:   '#ffffff', nodeBorder: '#d1d5db',
-        headerFill: '#f9fafb', headerText: '#111',
-        itemText:   '#111',   dimText: '#6b7280',
-        edge: '#9ca3af', edgeLabel: '#4b5563',
-        active: '#d97706', accept: '#15803d', start: '#1d4ed8',
-        divider: '#e5e5e5',
+        nodeFill:   '#fbfdfc', nodeBorder: '#9fb7b0',
+        headerFill: '#e1f4ef', headerText: '#13211f',
+        itemText:   '#13211f', dimText: '#8aa09a',
+        edge: '#9fb7b0', edgeLabel: '#536763',
+        active: '#d97706', accept: '#15803d', start: '#0f766e',
+        divider: '#d6e2de',
       };
 
   /* arrowheads */

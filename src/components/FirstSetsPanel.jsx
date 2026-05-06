@@ -8,11 +8,20 @@ import { EPSILON } from '../utils/grammarUtils.js';
 
 export default function FirstSetsPanel() {
   const { parserData, darkMode } = useParser();
+  const th = darkMode ? 'dark' : 'light';
 
-  if (!parserData) return null;
+  if (!parserData) {
+    return (
+      <div className={`panel ${th}`}>
+        <div className="panel-header">
+          <div className="panel-title">FIRST Sets</div>
+        </div>
+        <div className="empty-state">Generate a parser to see FIRST sets.</div>
+      </div>
+    );
+  }
 
   const { grammar, firstSets } = parserData;
-  const th = darkMode ? 'dark' : 'light';
 
   return (
     <div className={`panel ${th}`}>
