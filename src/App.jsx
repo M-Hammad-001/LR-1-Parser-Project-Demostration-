@@ -43,8 +43,6 @@ export default function App() {
         </div>
         <div className="header-right">
           <a
-            href="https://en.wikipedia.org/wiki/LR_parser"
-            target="_blank"
             rel="noopener noreferrer"
             className="header-link"
           >
